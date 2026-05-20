@@ -2,6 +2,8 @@
 
 Este repositorio contiene la interfaz de usuario moderna desarrollada en **React** y **TypeScript**. Es el cliente encargado de conectar a los usuarios con el sistema de fila virtual de alta concurrencia, proporcionando una experiencia fluida y en tiempo real durante la espera para la adquisición de boletos.
 
+> ⚙️ **¿Buscas el Backend?** Puedes ver el motor de alta concurrencia en Go en el siguiente repositorio: [go-virtual-ticket-system](https://github.com/diazjohan98/go-virtual-ticket-system.git)
+
 ## 🛠️ Tecnologías Utilizadas
 
 - **React (v18+):** Librería principal para la construcción de la interfaz basada en componentes.
